@@ -1,0 +1,19 @@
+[
+  "input_tokens",
+  "output_tokens",
+  "token_total",
+  "latency_ms",
+  "estimated_cost",
+  "cost_deviation",
+  "latency_deviation",
+  "groundedness_score",
+  "grounding_deviation",
+  "confidence_score",
+  "confidence_grounding_gap",
+  "pii_detected",
+  "bias_score",
+  "safety_score",
+  "high_impact_action",
+  "policy_violation",
+  "responsibility_signal"
+]

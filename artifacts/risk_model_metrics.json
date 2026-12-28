@@ -1,0 +1,64 @@
+{
+  "model_type": "random_forest",
+  "note": "Metrics computed on a held-out split of SYNTHETIC data only.",
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion_matrix": [
+    [
+      1700,
+      0
+    ],
+    [
+      0,
+      300
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 1700.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 300.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2000.0
+    }
+  },
+  "feature_importance": {
+    "safety_score": 0.2039,
+    "grounding_deviation": 0.1623,
+    "groundedness_score": 0.1622,
+    "responsibility_signal": 0.1219,
+    "output_tokens": 0.0738,
+    "latency_ms": 0.064,
+    "latency_deviation": 0.0538,
+    "confidence_score": 0.0372,
+    "input_tokens": 0.027,
+    "token_total": 0.0256,
+    "confidence_grounding_gap": 0.0161,
+    "cost_deviation": 0.0126,
+    "policy_violation": 0.0107,
+    "estimated_cost": 0.0103,
+    "pii_detected": 0.0085,
+    "high_impact_action": 0.0077,
+    "bias_score": 0.0025
+  }
+}

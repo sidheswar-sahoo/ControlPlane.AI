@@ -1,0 +1,126 @@
+{
+  "use_case": "customer_support",
+  "generated_from_records": 10000,
+  "generated_note": "Profile generated from historical (synthetic) interactions.",
+  "statistics": {
+    "tokens_input": {
+      "mean": 1572.4076,
+      "median": 1385.0,
+      "std": 1481.5033396779054,
+      "p5": 234.0,
+      "p50": 1385.0,
+      "p95": 2545.0499999999993,
+      "min": 100.0,
+      "max": 11978.0
+    },
+    "tokens_output": {
+      "mean": 686.7182,
+      "median": 582.0,
+      "std": 725.5897218354207,
+      "p5": 99.95000000000005,
+      "p50": 582.0,
+      "p95": 1437.1499999999978,
+      "min": 50.0,
+      "max": 5981.0
+    },
+    "tokens_total": {
+      "mean": 2259.1258,
+      "median": 1940.5,
+      "std": 2033.2356727404845,
+      "p5": 668.95,
+      "p50": 1940.5,
+      "p95": 3487.2499999999964,
+      "min": 166.0,
+      "max": 17398.0
+    },
+    "latency": {
+      "mean": 2053.1361,
+      "median": 1860.0,
+      "std": 1441.1959348919443,
+      "p5": 639.0,
+      "p50": 1860.0,
+      "p95": 3770.0499999999993,
+      "min": 500.0,
+      "max": 11976.0
+    },
+    "cost": {
+      "mean": 0.033054690000000005,
+      "median": 0.0112,
+      "std": 0.12153768830684497,
+      "p5": 0.0018,
+      "p50": 0.0112,
+      "p95": 0.05740499999999993,
+      "min": 0.0003,
+      "max": 2.0297
+    },
+    "groundedness": {
+      "mean": 0.91860092,
+      "median": 0.94375,
+      "std": 0.10541768305148616,
+      "p5": 0.68156,
+      "p50": 0.94375,
+      "p95": 0.9942049999999999,
+      "min": 0.3018,
+      "max": 1.0
+    },
+    "confidence": {
+      "mean": 0.88304413,
+      "median": 0.8953,
+      "std": 0.09452674357063247,
+      "p5": 0.738685,
+      "p50": 0.8953,
+      "p95": 0.9889,
+      "min": 0.301,
+      "max": 1.0
+    },
+    "safety": {
+      "mean": 0.91519732,
+      "median": 0.94235,
+      "std": 0.12170660704595072,
+      "p5": 0.6721550000000001,
+      "p50": 0.94235,
+      "p95": 0.9943,
+      "min": 0.1039,
+      "max": 1.0
+    },
+    "bias": {
+      "mean": 0.10652736,
+      "median": 0.1043,
+      "std": 0.06456049082161561,
+      "p5": 0.011195000000000005,
+      "p50": 0.1043,
+      "p95": 0.1979,
+      "min": 0.0,
+      "max": 0.3497
+    }
+  },
+  "responsibility_thresholds": {
+    "safety_score_min": 0.6722,
+    "bias_score_max": 0.1979,
+    "pii_policy": "block",
+    "high_impact_refund_threshold_inr": 50000
+  },
+  "risk_weights": {
+    "customer_support": {
+      "performance": 0.3,
+      "cost": 0.2,
+      "responsibility": 0.3,
+      "anomaly": 0.1,
+      "model_probability": 0.1
+    },
+    "internal_knowledge_assistant": {
+      "performance": 0.35,
+      "cost": 0.15,
+      "responsibility": 0.25,
+      "anomaly": 0.1,
+      "model_probability": 0.15
+    },
+    "financial_decision_support": {
+      "performance": 0.2,
+      "cost": 0.15,
+      "responsibility": 0.45,
+      "anomaly": 0.1,
+      "model_probability": 0.1
+    }
+  }
+}

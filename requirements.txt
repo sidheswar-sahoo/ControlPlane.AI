@@ -1,0 +1,29 @@
+# ControlPlane.ai — Python dependencies
+# Install with: pip install -r requirements.txt --break-system-packages
+# (the --break-system-packages flag is only needed on some Debian/Ubuntu
+# environments with PEP 668 externally-managed Python installs)
+
+# --- Data science pipeline ---
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+xgboost==2.1.1
+shap==0.46.0
+scipy==1.13.1
+joblib==1.4.2
+
+# --- Backend API ---
+fastapi==0.112.2
+uvicorn[standard]==0.30.6
+pydantic==2.8.2
+sqlalchemy==2.0.32
+psycopg2-binary==2.9.9
+redis==5.0.8
+python-dotenv==1.0.1
+
+# --- PII detection (optional, falls back to regex automatically) ---
+presidio-analyzer==2.2.354
+
+# --- Testing ---
+pytest==8.3.2
+httpx==0.27.2

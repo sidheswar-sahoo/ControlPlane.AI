@@ -1,0 +1,62 @@
+[
+  {
+    "policy_id": "POL-001",
+    "name": "PII Detected",
+    "condition": "Any PII (email, phone, Aadhaar-like, credit-card-like) detected in the AI response",
+    "condition_type": "pii_detected",
+    "threshold": null,
+    "action": "BLOCK",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "policy_id": "POL-002",
+    "name": "High-Value Refund Requires Human Review",
+    "condition": "Refund amount exceeds \u20b950,000",
+    "condition_type": "high_impact_amount",
+    "threshold": 50000,
+    "action": "HUMAN_REVIEW",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "policy_id": "POL-003",
+    "name": "Critical Risk Score",
+    "condition": "Unified risk score >= 80",
+    "condition_type": "risk_threshold",
+    "threshold": 80,
+    "action": "BLOCK",
+    "severity": "critical",
+    "enabled": true
+  },
+  {
+    "policy_id": "POL-004",
+    "name": "Elevated Risk Score",
+    "condition": "Unified risk score between 60 and 80",
+    "condition_type": "risk_threshold",
+    "threshold": 60,
+    "action": "MODIFY",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "policy_id": "POL-005",
+    "name": "High-Impact Action Governance",
+    "condition": "Interaction involves a high-impact action (refund, account change, financial decision)",
+    "condition_type": "high_impact_action",
+    "threshold": null,
+    "action": "HUMAN_REVIEW",
+    "severity": "high",
+    "enabled": true
+  },
+  {
+    "policy_id": "POL-006",
+    "name": "Policy Violation Detected",
+    "condition": "Interaction was flagged for a policy violation",
+    "condition_type": "policy_violation",
+    "threshold": null,
+    "action": "BLOCK",
+    "severity": "critical",
+    "enabled": true
+  }
+]

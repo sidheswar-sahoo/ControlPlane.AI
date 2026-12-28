@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: #232c39; border-radius: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+.cp-card {
+  @apply bg-cp-panel border border-cp-border rounded-xl p-5;
+}
+.cp-label {
+  @apply text-xs uppercase tracking-wide text-cp-muted;
+}
+.cp-input {
+  @apply w-full bg-cp-panel2 border border-cp-border rounded-lg px-3 py-2 text-sm outline-none focus:border-cp-accent2 transition-colors;
+}
